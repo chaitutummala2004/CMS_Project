@@ -1,0 +1,14 @@
+extends userLayout 
+
+block content-head 
+    title Manage Preferences - Canteen Booking
+    
+block content-body 
+  .preferences-content
+    h2 Manage Preferences
+    form(action="/user/manage-preferences" method="POST")
+      label Dietary Restrictions
+      input(type="text" name="dietaryRestrictions" value=user.dietaryRestrictions)
+      label Favorite Dishes
+      input(type="text" name="favoriteDishes" value=user.favoriteDishes)
+      button(type="submit") Save Preferences

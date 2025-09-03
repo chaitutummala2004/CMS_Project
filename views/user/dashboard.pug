@@ -1,0 +1,89 @@
+extends userLayout 
+
+block content-head 
+    title Canteen Order Dashboard
+  
+block content-body 
+  .main-content
+    .landing
+      h1 Welcome back, #{user.first_name}!
+
+      .quick-actions
+        .action-card View Today's Menu
+        .action-card Recent Orders
+        .action-card Special Meal Offers
+        .action-card Meal Subscription Options
+        .action-card View Loyalty Points
+
+      .promo-banner
+        h2 Check out our latest offers!
+        .promo-cards
+          .promo-card
+            h3 20% Off Your Next Meal
+            p Place an order today and get 20% off your next meal!
+            button.promo-btn Learn More
+          .promo-card
+            h3 Free Beverage
+            p Enjoy a free beverage with orders over $10!
+            button.promo-btn Learn More
+          .promo-card
+            h3 Last-Minute Specials
+            p Find amazing last-minute meal deals and save big!
+            button.promo-btn Learn More
+          .promo-card
+            h3 Refer a Friend
+            p Refer a friend and both get discounts on your next meal!
+            button.promo-btn Learn More
+
+    .user-tips
+      h2 Dining Tips
+      ul
+        li Plan your meals ahead to save time during peak hours.
+        li Check the daily menu for special items and discounts.
+        li Keep your digital wallet handy for quick payments.
+        li Use our online order system to avoid wait times.
+
+    .news-section
+      h2 Latest Canteen News
+      p Stay updated on the latest menu changes, new meal options, and health guidelines.
+        a(href="#") Read more...
+
+    .faq-section
+      h2 Frequently Asked Questions
+      .accordion
+        .accordion-item
+          .accordion-header
+            span What is the order cancellation policy?
+            button.accordion-icon + 
+          .accordion-content
+            p Orders can be canceled within 10 minutes of placing them. Check 'My Orders' to manage cancellations.
+        .accordion-item
+          .accordion-header
+            span How do I change my order?
+            button.accordion-icon + 
+          .accordion-content
+            p You can modify your order in the 'My Orders' section within 5 minutes of placing it.
+        .accordion-item
+          .accordion-header
+            span What should I do if my order is delayed?
+            button.accordion-icon + 
+          .accordion-content
+            p If your order is delayed, check your notifications for updates, or contact our support team for assistance.
+        .accordion-item
+          .accordion-header
+            span How can I contact customer support?
+            button.accordion-icon + 
+          .accordion-content
+            p You can reach our customer support via email at support@canteen.com or call us at 1-800-555-5678.
+        .accordion-item
+          .accordion-header
+            span What should I do if I lost my digital receipt?
+            button.accordion-icon + 
+          .accordion-content
+            p If you lost your receipt, check 'My Orders' in your account for a downloadable copy.
+
+    .feedback-section
+      p We value your feedback!
+      button.feedback-btn Give Feedback
+
+    include userFooter

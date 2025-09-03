@@ -1,0 +1,12 @@
+{
+    "data": [
+        {
+            "name": "Canteen 1",
+            "location": "IN"
+        },
+        {
+            "name": "Canteen 2",
+            "location": "AU"
+        }
+    ]
+}

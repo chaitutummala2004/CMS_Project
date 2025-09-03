@@ -1,0 +1,16 @@
+extends userLayout 
+
+block content-head 
+    title Table Reservations - Canteen Booking
+    
+block content-body 
+  .reservation-content
+    h2 Reserve a Table
+    form(action="/user/table-reservation" method="POST")
+      label Date
+      input(type="date" name="reservationDate" required)
+      label Time
+      input(type="time" name="reservationTime" required)
+      label Number of People
+      input(type="number" name="people" min="1" required)
+      button(type="submit") Reserve Table

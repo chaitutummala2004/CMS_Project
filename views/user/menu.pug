@@ -1,0 +1,37 @@
+extends userLayout
+
+block content-head
+    title Canteen's Menu
+
+block content-body
+    .menu-content
+        h2 Today's Menu
+        h3 Lunch Items
+        each item in lunchItems
+            .menu-item
+                i(class=item.icon) // Font Awesome icon
+                img(src=item.image, alt=item.name)
+                h4= item.name
+                p= item.description
+                p.price= `$${item.price}`
+                button.order-btn Order Now
+        
+        h3 Dinner Items
+        each item in dinnerItems
+            .menu-item
+                i(class=item.icon)
+                img(src=item.image, alt=item.name)
+                h4= item.name
+                p= item.description
+                p.price= `$${item.price}`
+                button.order-btn Order Now
+
+        h3 Tiffin Items
+        each item in tiffinItems
+            .menu-item
+                i(class=item.icon)
+                img(src=item.image, alt=item.name)
+                h4= item.name
+                p= item.description
+                p.price= `$${item.price}`
+                button.order-btn Order Now

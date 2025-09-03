@@ -1,0 +1,15 @@
+extends userLayout 
+
+block content-head 
+    title Payment Methods - Canteen Booking
+    
+block content-body 
+  .payment-methods-content
+    h2 Payment Methods
+    each method in paymentMethods
+      .payment-method
+        h3= method.type
+        p Card Number: **** **** **** #{method.last4}
+        button.edit-btn Edit
+        button.delete-btn Delete
+    button.add-btn Add New Payment Method

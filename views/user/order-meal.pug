@@ -1,0 +1,15 @@
+extends userLayout 
+
+block content-head 
+    title Order a Meal - Canteen Booking
+    
+block content-body 
+  .order-form-content
+    h2 Order a Meal
+    form(action="/user/order-meal" method="POST")
+      each item in menuItems
+        .menu-item
+          label
+            input(type="checkbox" name="items[]" value=item.id)
+            | #{item.name} - $#{item.price}
+      button(type="submit") Place Order

@@ -1,0 +1,50 @@
+[
+  {
+      "id": 1,
+      "canteen_id": 1,
+      "items": [
+          {
+              "name": "Cheese Sandwich",
+              "price": 3.50,
+              "description": "A classic cheese sandwich with fresh ingredients."
+          },
+          {
+              "name": "Chicken Salad",
+              "price": 5.00,
+              "description": "A healthy chicken salad with mixed greens."
+          }
+      ]
+  },
+  {
+      "id": 2,
+      "canteen_id": 2,
+      "items": [
+          {
+              "name": "Veggie Wrap",
+              "price": 4.00,
+              "description": "A wrap filled with fresh vegetables and hummus."
+          },
+          {
+              "name": "Fruit Smoothie",
+              "price": 3.00,
+              "description": "A refreshing smoothie made with seasonal fruits."
+          }
+      ]
+  },
+  {
+      "id": 3,
+      "canteen_id": 3,
+      "items": [
+          {
+              "name": "Pasta Primavera",
+              "price": 6.00,
+              "description": "Pasta tossed with fresh vegetables and olive oil."
+          },
+          {
+              "name": "Chocolate Cake",
+              "price": 2.50,
+              "description": "A rich chocolate cake with frosting."
+          }
+      ]
+  }
+]

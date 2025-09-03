@@ -1,0 +1,14 @@
+extends userLayout 
+
+block content-head 
+    title Order Status - Canteen Booking
+    
+block content-body 
+  .order-status-content
+    h2 Order Status
+    each order in activeOrders
+      .order-status-item
+        h3 Order #= order.id
+        p Status: #{order.status}
+        p Estimated Delivery: #{order.estimatedDelivery}
+
